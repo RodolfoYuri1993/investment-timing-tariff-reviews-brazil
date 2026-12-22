@@ -1,0 +1,10 @@
+﻿desfecho;termo;coef;ep;p;p_permutacao;N
+variação % do saldo em curso;mês anterior ao corte;-6,09;1,82;0,0009;;1605
+variação % do saldo em curso;mês do corte;-24,01;1,88;0,0;0,0;1605
+variação % do saldo em curso;mês seguinte;6,87;1,52;0,0;;1605
+unitização (% do saldo anterior);mês anterior ao corte;12,32;5,29;0,0199;;1605
+unitização (% do saldo anterior);mês do corte;40,79;6,16;0,0;0,0;1605
+unitização (% do saldo anterior);mês seguinte;-0,41;4,39;0,9256;;1605
+ln gasto em obras;mês anterior ao corte;0,22;0,09;0,0118;;1605
+ln gasto em obras;mês do corte;0,28;0,11;0,0092;0,0;1605
+ln gasto em obras;mês seguinte;-0,18;0,06;0,0024;;1605

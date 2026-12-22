@@ -1,0 +1,7 @@
+﻿especificacao;desfecho;termo;coef;ep;p;efeito_pct;N;p_permutacao
+k relativo à revisão (igual ao artigo);ln_gasto;km1;0,1611;0,0907;0,0974;17,4837;135;
+ano civil da data de corte;ln_gasto;corte;0,0875;0,0458;0,077;9,1466;135;0,198
+k, só 2019–2025 (janela do PDD);ln_gasto;km1;0,0779;0,0504;0,1445;8,1021;105;
+k relativo à revisão (igual ao artigo);ln_unit;km1;0,262;0,1009;0,0212;29,9504;135;
+ano civil da data de corte;ln_unit;corte;0,1485;0,0444;0,0048;16,0143;135;0,041
+k, só 2019–2025 (janela do PDD);ln_unit;km1;0,1742;0,0706;0,0271;19,0274;105;
