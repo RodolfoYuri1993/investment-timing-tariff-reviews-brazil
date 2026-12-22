@@ -1,5 +1,7 @@
 # Data and code for: *Investing before the reset: Tariff review timing and network investment in Brazilian electricity distribution*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25539614.svg)](https://doi.org/10.5281/zenodo.25539614)
+
 Rodolfo Yuri de Almeida Fontana (ORCID 0009-0003-9501-2652) and Fernando de Lima Caneppele
 Graduate Program in Electrical Engineering (PPGEE), Polytechnic School, University of São Paulo
 
@@ -38,4 +40,4 @@ Results files (`*_BR.csv`) are included for reference.
 Code: MIT. Data and results: CC BY 4.0. Original ANEEL and IBGE data remain subject to their public terms of use.
 
 ## How to cite
-Fontana, R. Y. A., & Caneppele, F. L. (2026). Data and code for: Investing before the reset: Tariff review timing and network investment in Brazilian electricity distribution [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXXX
+Fontana, R. Y. A., & Caneppele, F. L. (2026). Data and code for: Investing before the reset: Tariff review timing and network investment in Brazilian electricity distribution [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25539614
