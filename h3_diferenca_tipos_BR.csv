@@ -1,0 +1,7 @@
+﻿comparacao;diferenca;ep;p
+km1_mel − km1_exp;0,131;0,138;0,342
+km1_mel − km1_ren;0,195;0,118;0,099
+km1_exp − km1_ren;0,063;0,098;0,52
+coef km1_exp;0,248;0,078;0,0025
+coef km1_mel;0,38;0,125;0,0037
+coef km1_ren;0,185;0,072;0,0136

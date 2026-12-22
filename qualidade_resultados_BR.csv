@@ -1,0 +1,17 @@
+﻿modelo;termo;coef;ep;p;N
+ltot: defasagens do investimento;linv_l1;-0,057;0,038;0,1402;293
+ltot: defasagens do investimento;linv_l2;-0,078;0,041;0,0619;293
+ltot: defasagens das obras de melhoria;lmel_l1;-0,021;0,014;0,1412;291
+ltot: defasagens das obras de melhoria;lmel_l2;-0,017;0,012;0,1463;291
+ldec: defasagens do investimento;linv_l1;-0,012;0,024;0,6032;293
+ldec: defasagens do investimento;linv_l2;-0,027;0,034;0,44;293
+ldec: defasagens das obras de melhoria;lmel_l1;-0,013;0,013;0,3187;291
+ldec: defasagens das obras de melhoria;lmel_l2;-0,004;0,009;0,6788;291
+ltot: forma reduzida (pico um/dois anos antes);km1_l1;0,017;0,03;0,5717;322
+ltot: forma reduzida (pico um/dois anos antes);km1_l2;0,01;0,033;0,7562;322
+ldec: forma reduzida (pico um/dois anos antes);km1_l1;-0,016;0,024;0,5091;322
+ldec: forma reduzida (pico um/dois anos antes);km1_l2;0,014;0,023;0,552;322
+ltot: VI (calendário → investimento defasado);linv_l1;0,034;0,111;0,7635;310
+   1º estágio;km1_l1;0,266;0,061;0,0001;310
+ldec: VI (calendário → investimento defasado);linv_l1;-0,093;0,093;0,3223;310
+   1º estágio;km1_l1;0,266;0,061;0,0001;310

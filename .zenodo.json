@@ -1,0 +1,12 @@
+{
+  "title": "Data and code for: Investing before the reset: Tariff review timing and network investment in Brazilian electricity distribution",
+  "upload_type": "dataset",
+  "description": "Data, code and results that reproduce the tables and figures of the paper. All data are public (ANEEL and IBGE).",
+  "creators": [
+    {"name": "Fontana, Rodolfo Yuri de Almeida", "affiliation": "University of São Paulo", "orcid": "0009-0003-9501-2652"},
+    {"name": "Caneppele, Fernando de Lima", "affiliation": "University of São Paulo"}
+  ],
+  "keywords": ["incentive regulation", "regulatory lag", "investment timing", "electricity distribution", "Brazil"],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Data and code for: Investing before the reset: Tariff review timing and network investment in Brazilian electricity distribution"
+type: dataset
+authors:
+  - family-names: Fontana
+    given-names: Rodolfo Yuri de Almeida
+    orcid: "https://orcid.org/0009-0003-9501-2652"
+    affiliation: "University of São Paulo"
+  - family-names: Caneppele
+    given-names: Fernando de Lima
+    affiliation: "University of São Paulo"
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/RodolfoYuri1993/investment-timing-tariff-reviews-brazil"
+keywords: [incentive regulation, regulatory lag, investment timing, electricity distribution, Brazil]

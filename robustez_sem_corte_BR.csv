@@ -1,0 +1,4 @@
+﻿amostra;coef;ep;p;N
+com corte (principal);0,211;0,082;0,0132;346
+sem corte;0,206;0,084;0,0178;350
+todas as obs., inclusive zeros (arcsinh);0,203;0,083;0,0184;350

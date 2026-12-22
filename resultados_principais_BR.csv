@@ -1,0 +1,16 @@
+﻿teste;coef;ep;p;N;empresas
+Todas as concessionárias, 2019–2025;0,211;0,082;0,0132;346;50
+Investimento médio ≥ R$ 10 mi/ano;0,261;0,1;0,0126;283;41
+Investimento médio ≥ R$ 100 mi/ano;0,276;0,064;0,0001;242;35
+Ponderado pelo porte;0,294;0,046;0,0;346;50
+Com tendência linear por empresa;0,197;0,091;0,0344;346;50
+2016–2025;0,258;0,058;0,0;471;50
+Sem o ano de 2022;0,276;0,083;0,0016;296;50
+Só datas de revisão do MME ou verificadas;0,23;0,076;0,0038;310;50
+Sem a coorte de 2023;0,316;0,103;0,005;194;28
+Só privadas (controle no ano);0,186;0,098;0,0661;286;43
+Só não privadas (estatais, municipais, cooperativa);0,312;0,177;0,1108;60;10
+Incluindo k = −2;0,247;0,102;0,0188;346;50
+Tipo de obra: Expansão;0,248;0,078;0,0025;343;50
+Tipo de obra: Melhoria;0,38;0,125;0,0037;330;50
+Tipo de obra: Renovação;0,185;0,072;0,0139;297;47

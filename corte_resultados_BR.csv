@@ -1,0 +1,16 @@
+﻿modelo;termo;coef;ep;p;N
+A: interação com revisão no 2º semestre;km1;0,388;0,089;0,0001;346
+A: interação com revisão no 2º semestre;k0;-0,066;0,065;0,3082;346
+A: interação com revisão no 2º semestre;kp1;-0,04;0,06;0,5091;346
+A: interação com revisão no 2º semestre;km1_t;-0,246;0,132;0,0686;346
+A: interação com revisão no 2º semestre;k0_t;0,269;0,091;0,0049;346
+A: interação com revisão no 2º semestre;kp1_t;0,1;0,1;0,3206;346
+B: ano da revisão × fração do ano que entra na base;km1;0,206;0,084;0,0174;346
+B: ano da revisão × fração do ano que entra na base;k0;-0,044;0,066;0,5102;346
+B: ano da revisão × fração do ano que entra na base;k0_frac;0,976;0,333;0,0051;346
+C: revisões jan–jun (corte no ano anterior);km1;0,397;0,089;0,0001;220
+C: revisões jan–jun (corte no ano anterior);k0;-0,033;0,067;0,6213;220
+C: revisões jan–jun (corte no ano anterior);kp1;-0,001;0,063;0,9828;220
+C: revisões jul–dez (corte no próprio ano);km1;0,142;0,11;0,2021;275
+C: revisões jul–dez (corte no próprio ano);k0;0,201;0,079;0,0135;275
+C: revisões jul–dez (corte no próprio ano);kp1;0,042;0,085;0,6255;275

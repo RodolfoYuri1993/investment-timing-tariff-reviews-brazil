@@ -1,0 +1,63 @@
+# Revisões tarifárias periódicas (RTP) por concessionária, nomes como no PDD/ANEEL.
+# fonte: 'MME' = Informativo Tarifário/Gestão do MME (tabela de calendário do ano, revisões destacadas ou rotuladas RTP);
+#        'V'   = verificado em nota técnica/comunicado; 'I' = inferido pelo ciclo contratual (intervalo regular entre revisões)
+# Obs.: a tabela de 2018 do MME repete os destaques de 2019 (erro do documento); as revisões de 2018 são inferidas do ciclo
+#       e conferidas com notas técnicas quando disponíveis.
+CAL = {
+ 'Enel SP':              {2015:'V',2019:'MME',2023:'MME'},
+ 'Enel RJ':              {2014:'V',2018:'V',2023:'MME'},
+ 'Enel CE':              {2015:'V',2019:'MME',2023:'MME'},
+ 'Enel GO':              {2017:'MME',2023:'MME'},
+ 'CPFL Paulista':        {2013:'V',2018:'V',2023:'MME'},
+ 'CPFL Piratininga':     {2015:'I',2019:'MME',2023:'MME'},
+ 'CPFL Santa Cruz':      {2016:'I',2021:'MME',2026:'I'},
+ 'RGE':                  {2013:'I',2018:'I',2023:'MME'},
+ 'Cemig-D':              {2013:'V',2018:'I',2023:'MME'},
+ 'Light':                {2017:'MME',2022:'MME'},
+ 'EDP ES':               {2016:'I',2019:'MME',2022:'MME',2025:'MME'},
+ 'EDP SP':               {2015:'I',2019:'MME',2023:'MME'},
+ 'Energisa MT':          {2013:'I',2018:'I',2023:'MME'},
+ 'Energisa MS':          {2013:'I',2018:'I',2023:'MME'},
+ 'Energisa SE':          {2013:'I',2018:'I',2023:'MME'},
+ 'Energisa TO':          {2015:'I',2020:'MME',2025:'MME'},
+ 'Energisa PB':          {2017:'MME',2021:'MME',2025:'MME'},
+ 'Energisa MG':          {2016:'I',2021:'MME',2026:'I'},
+ 'Energisa Sul-Sudeste': {2016:'I',2021:'MME',2026:'V'},
+ 'Energisa AC':          {2023:'MME'},
+ 'Energisa RO':          {2023:'MME'},
+ 'Equatorial MA':        {2013:'I',2017:'MME',2021:'MME',2025:'MME'},
+ 'Equatorial PA':        {2015:'I',2019:'MME',2023:'MME'},
+ 'Equatorial PI':        {2023:'MME'},
+ 'Equatorial AL':        {2024:'V'},
+ 'CEEE Equatorial':      {2016:'I',2021:'MME',2026:'I'},
+ 'CEA Equatorial':       {2023:'MME'},
+ 'Neoenergia Coelba':    {2013:'I',2018:'I',2023:'MME'},
+ 'Neoenergia Cosern':    {2013:'I',2018:'I',2023:'MME'},
+ 'Neoenergia Elektro':   {2015:'I',2019:'MME',2023:'MME'},
+ 'Neoenergia Pernambuc': {2013:'I',2017:'MME',2021:'MME',2025:'MME'},
+ 'Neoenergia Brasília':  {2016:'I',2021:'MME',2026:'I'},
+ 'Amazonas Energia':     {2023:'MME'},
+ 'Roraima Energia':      {2023:'MME'},
+ 'Copel-Dis':            {2016:'I',2021:'MME',2026:'V'},
+ 'Celesc-Dis':           {2016:'I',2021:'MME',2026:'I'},
+ 'Chesp':                {2016:'I',2021:'MME',2026:'I'},
+ 'Cocel':                {2016:'I',2021:'MME',2026:'I'},
+ 'Cooperaliança':        {2017:'MME',2022:'MME'},
+ 'Dcelt':                {2016:'I',2021:'MME',2026:'I'},
+ 'Demei':                {2017:'MME',2022:'MME'},
+ 'Dmed':                 {2015:'I',2020:'MME',2025:'MME'},
+ 'Eflul':                {2016:'I',2021:'MME',2026:'I'},
+ 'Eletrocar':            {2017:'MME',2022:'MME'},
+ 'Hidropan':             {2017:'MME',2022:'MME'},
+ 'João Cesa':            {2016:'I',2021:'MME',2026:'I'},
+ 'Mux Energia':          {2017:'MME',2022:'MME'},
+ 'Nova Palma':           {2017:'MME',2022:'MME'},
+ 'Santa Maria':          {2016:'I',2021:'MME',2026:'I'},
+ 'Sulgipe':              {2017:'MME',2022:'MME'},
+}
+# controle e mudanças de controle (ano a partir do qual vale o novo controlador)
+CONTROLE = {'Cemig-D':'est','Copel-Dis':'est','Celesc-Dis':'est','Dmed':'mun','Demei':'mun','Cocel':'mun',
+            'Eletrocar':'mun','Cooperaliança':'coop'}
+MUDA = {'Amazonas Energia':2019,'Roraima Energia':2019,'CEA Equatorial':2022,'Equatorial PI':2019,'Equatorial AL':2019,
+        'Energisa AC':2019,'Energisa RO':2019,'CEEE Equatorial':2022,'Neoenergia Brasília':2021,'Enel GO':2023,'Copel-Dis':2024}
+EST_ANTES = set(MUDA)-{'Enel GO'}   # estatais antes da mudança (Enel GO: privada -> privada)
